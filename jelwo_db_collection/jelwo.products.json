@@ -1,0 +1,91 @@
+[{
+  "_id": {
+    "$oid": "691eff17910f64f7e0b196f7"
+  },
+  "frontImg": "1763639063468-about-1.webp",
+  "backImg": "1763639063481-earning-back.webp",
+  "price": 1899,
+  "discount": 400,
+  "rating": 4,
+  "discountPercentage": 17,
+  "title": "Simple Pearl Earring",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "691effea910f64f7e0b19702"
+  },
+  "frontImg": "1768928909556-banglefront1.webp",
+  "backImg": "1768928909556-bangle front.webp",
+  "price": 3499,
+  "discount": 500,
+  "rating": 4,
+  "discountPercentage": 13,
+  "title": "Blossom Diamond Bangle",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "691f00c3910f64f7e0b19705"
+  },
+  "frontImg": "1763639491527-about-7.webp",
+  "backImg": "1763639491532-ring-back.webp",
+  "price": 4299,
+  "discount": 700,
+  "rating": 4,
+  "discountPercentage": 14,
+  "title": "Chic Diamond Ring",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "691f03c0910f64f7e0b19711"
+  },
+  "frontImg": "1763640256898-design-front4.webp",
+  "backImg": "1763640256898-design-back4.webp",
+  "price": 2899,
+  "discount": 600,
+  "rating": 4,
+  "discountPercentage": 17,
+  "title": "Gemstone Jhumkas",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "691f04e2910f64f7e0b1971e"
+  },
+  "frontImg": "1763640546440-about-9.webp",
+  "backImg": "1763640546440-diamondring-back.webp",
+  "price": 12499,
+  "discount": 2500,
+  "rating": 5,
+  "discountPercentage": 17,
+  "title": "Cluster Diamond Ring",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "691f0537910f64f7e0b19721"
+  },
+  "frontImg": "1763640631035-designfront-8.webp",
+  "backImg": "1763640631035-design-back8.webp",
+  "price": 4599,
+  "discount": 900,
+  "rating": 4,
+  "discountPercentage": 16,
+  "title": "Flora Diamond Bangle",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69bd35bce289ebd6622fcf7d"
+  },
+  "frontImg": "1774007740094-home-1.webp",
+  "backImg": "1774007740096-home-2.webp",
+  "price": 2599,
+  "discount": 400,
+  "rating": 4,
+  "discountPercentage": 13,
+  "title": "Golden Pendant Necklace",
+  "__v": 0
+}]

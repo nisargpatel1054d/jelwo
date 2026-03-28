@@ -1,0 +1,108 @@
+[{
+  "_id": {
+    "$oid": "68ef420ed9b64bdf601a9d54"
+  },
+  "name": "Sanjana Patidar",
+  "email": "sanjanapatidar53@gmail.com",
+  "password": "$2b$10$L1XuXux70fDtCkqyk4oukeY..yLbyoJcqPIL19JdmW1NKdZMhVfM2",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68ef76c2b9b43aeb71bc68fe"
+  },
+  "name": "ajay",
+  "email": "ajay42@gmail.com",
+  "password": "$2b$10$4ZslxNsNOcDTsA1HWT0JOuo4EkNeOqL4FzveLiB8ARg0ewe7rIpIe",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68ef825eb9b43aeb71bc690c"
+  },
+  "name": "janvi",
+  "email": "janvi53@gmail.com",
+  "password": "$2b$10$.qf1g3N2UBbVtpRiInwn5.ryDKNDKmyFJj2xmBQ.41e1zvKqZAkv6",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68ef82aeb9b43aeb71bc6912"
+  },
+  "name": "janvi",
+  "email": "jinal53@gmail.com",
+  "password": "$2b$10$WT3c8M1etu/bbG3e6J9J6ez9D9KKroPyud650tMm85uSZT/RkY7/6",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68fef943e46e5c0337591a0d"
+  },
+  "name": "Sanjana Patidar",
+  "email": "sanjanapatidar54@gmail.com",
+  "password": "$2b$10$yUzV0ne3YPgHG56Avsd8HOy2/6Sslnlbp0qoA1N3WRkfxR3DX8HzW",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68fef958e46e5c0337591a10"
+  },
+  "name": "Sanjana Patidar",
+  "email": "220101006031@gandhinagaruni.ac.in",
+  "password": "$2b$10$/FWnR4STcdsuQiEdbkEOzO3l4T3EXhp2cLSbGwNmhu3WVU7aD57UO",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "692147f9a16e45c8173ec657"
+  },
+  "name": "diksha",
+  "email": "diksha123@gmail.com",
+  "password": "$2b$10$TaSCvY87KKHWae5xwjxPVu1b1WrsXOlAYjkD8M7Wfynx8vBeRXjgG",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69281cf63a1f1decda40f44c"
+  },
+  "name": "ajay",
+  "email": "ajay@gmail.com",
+  "password": "$2b$10$8kLOl9nYdWN/mVKSE54HNO3pNCWMxLTtCZcVHDZkM69Y3IjJBdKZG",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6943f90bfc43278698bba617"
+  },
+  "name": "jyoti",
+  "email": "jyoti@gmail.com",
+  "password": "$2b$10$8VeuX6HGlv/7v7NPtv5xAOXdnoaX/mvmhXS.138oOZpk4wxNfQcg6",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69451d4644c82aab0f17603b"
+  },
+  "name": "sejal",
+  "email": "sejal123@gmail.com",
+  "password": "$2b$10$xQyf4e.z2NDE1of6HLg5zuUtNdOCkyia.TewYkyPCvHkBCARMyk7G",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6953860b275e16c1c11d8612"
+  },
+  "name": "sanjana",
+  "email": "sanjna123@gmail.com",
+  "password": "$2b$10$/nu7fBZqu9/ZUIBTANTuc.t.sqYXqrC0KZN26RdtEoJf3Xo4.EkOS",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6964932516967137e5287dcb"
+  },
+  "name": "hardik",
+  "email": "hardiklakum81@gmail.com",
+  "password": "$2b$10$nYsS0wou6CWQge2MK1B3J.17kt8yF894JqBkAHCqPJoMWlRdevP52",
+  "__v": 0
+}]

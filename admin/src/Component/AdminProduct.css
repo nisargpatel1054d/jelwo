@@ -1,0 +1,145 @@
+.admin-product-page {
+  font-family: "Poppins", sans-serif;
+  background: #f4f5f7;
+  min-height: 100vh;
+  padding: 40px;
+}
+
+/* Title */
+.admin-product-page h1 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #333;
+}
+
+/* Form Styling */
+.product-form {
+  flex-wrap: wrap;
+  margin-bottom: 40px;
+}
+
+.product-form input {
+  width: 100%;
+  margin-bottom: 10px;
+  margin-top: 10px;
+  padding: 10px 14px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  outline: none;
+  font-size: 15px;
+}
+
+.product-form input:focus {
+  border-color: #000;
+}
+
+.product-form button {
+  background: green;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.addbtn{
+  background-color: green;
+  color:white;
+  padding: 5px 10px;
+  border-radius: 10px;
+  border: none;
+}
+
+.product-form button:hover {
+  background: #333;
+}
+
+/* Product Grid */
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+}
+@media (max-width:999px){
+  .product-grid {
+  grid-template-columns: repeat(3, 1fr);
+}
+}
+@media (max-width:750px){
+  .product-grid {
+  grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (max-width:500px){
+  .product-grid {
+  grid-template-columns: repeat(1, 1fr);
+  }
+}
+/* Product Card */
+.product-card {
+  background: white;
+  border-radius: 12px;
+  padding: 15px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  text-align: center;
+  transition: 0.3s;
+}
+
+.product-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.1);
+}
+
+.product-card img {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+.price {
+  font-weight: 600;
+  color: #000;
+}
+
+.discount {
+  color: #28a745;
+  font-weight: 500;
+  margin-left: 6px;
+}
+
+.actions {
+  margin-top: 12px;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.edit-btn,
+.delete-btn {
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.edit-btn {
+  background: #ffc107;
+}
+
+.edit-btn:hover {
+  background: #e0a800;
+}
+
+.delete-btn {
+  background: #dc3545;
+  color: white;
+}
+
+.delete-btn:hover {
+  background: #bb2d3b;
+}
+

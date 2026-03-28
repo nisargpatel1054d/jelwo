@@ -1,0 +1,36 @@
+[{
+  "_id": {
+    "$oid": "68ef3fb8bc609a19a8925c83"
+  },
+  "name": "Sameer Smith",
+  "description": "A tech professional and style-conscious dad in his late 30s, Sameer prefers classic, elegant jewelry like metallic bracelets and minimalist rings. He shops for pieces that are versatile for work and social events",
+  "rating": 4.5,
+  "img": "https://i.ibb.co/rf1Sr5Kx/customer-4.webp"
+},
+{
+  "_id": {
+    "$oid": "68ef3fb8bc609a19a8925c84"
+  },
+  "name": "Britanny Johens",
+  "description": "A young professional in his late 20s, Britanny loves sleek and minimal jewelry like silver chains and bracelets. He prefers pieces that complement both formal and casual looks.",
+  "rating": 2,
+  "img": "https://i.ibb.co/1YTd1XTP/cust-2.webp"
+},
+{
+  "_id": {
+    "$oid": "68ef3fb8bc609a19a8925c85"
+  },
+  "name": "Kristen Brown",
+  "description": "A working mom in her late 30s, kristen appreciates classic and versatile jewelry like subtle diamond pieces and simple earrings. She shops for pieces that can be worn daily and for family gatherings.",
+  "rating": 5,
+  "img": "https://i.ibb.co/NgFwBCP5/cust-3.jpg"
+},
+{
+  "_id": {
+    "$oid": "68ef3fb8bc609a19a8925c86"
+  },
+  "name": "Claries Divas",
+  "description": "A tech professional and style-conscious daughter in his late 30s, Claries prefers classic, elegant jewelry like metallic bracelets and minimalist rings. He shops for pieces that are versatile for work and social events",
+  "rating": 3.5,
+  "img": "https://i.ibb.co/Kx01mjbS/customer-1.jpg"
+}]

@@ -1,0 +1,54 @@
+[{
+  "_id": {
+    "$oid": "691eb5966318f0d8845bbd83"
+  },
+  "name": "pendents",
+  "item": 10,
+  "image": "1763620246368-223951362.avif",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "691eb6bf6318f0d8845bbd8c"
+  },
+  "name": "Earrings",
+  "item": 12,
+  "image": "1763620543258-982817479.avif",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "691eb6d86318f0d8845bbd8f"
+  },
+  "name": "Bangles",
+  "item": 8,
+  "image": "1763620568187-826164850.avif",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "691eb74b6318f0d8845bbd92"
+  },
+  "name": "Bracelets",
+  "item": 4,
+  "image": "1763620683949-184185747.webp",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "696fb2679f37aaad9ba483e4"
+  },
+  "name": "Neclace",
+  "item": 8,
+  "image": "1768927847348-408977812.webp",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "696fb72ab1f2596b73e05b1d"
+  },
+  "name": "Nose Pin",
+  "item": 12,
+  "image": "1768929066801-497909647.avif",
+  "__v": 0
+}]
